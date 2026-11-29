@@ -4,11 +4,11 @@
 
 DouAi 是面向抖音的增强模块，作者 **yudigaga**。本仓库提供 LSPosed 模块介绍及正式 APK。
 
-当前正式版：**0.3.2 / 203**。
+当前正式版：**0.3.10 / 211**。
 
-[下载 DouAi-0.3.2-release.apk](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases/download/203-0.3.2/DouAi-0.3.2-release.apk) · [源码仓库](https://github.com/yudigaga/DouAi)
+[下载 DouAi-0.3.10-release.apk](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases/download/211-0.3.10/DouAi-0.3.10-release.apk) · [源码仓库](https://github.com/yudigaga/DouAi)
 
-本版更新离线帮助，支持在 AI 联系人与工作 AI 中共用、编写和管理 Skills，新增在线 MCP 工具管理，并改进抖音 41 竖屏取景恢复。详情见 [0.3.2 发布记录](https://github.com/yudigaga/DouAi/releases/tag/v0.3.2)。
+适配抖音 41.3.0（内部构建 41309900），更新评论语音、播放画质、首页界面及原生会话相关适配。 变更和验证范围见 [0.3.10 发布记录](https://github.com/yudigaga/DouAi/releases/tag/v0.3.10)。
 
 ## 核心功能
 
@@ -31,6 +31,7 @@ DouAi 是面向抖音的增强模块，作者 **yudigaga**。本仓库提供 LSP
 - 抖音 40.6.0 / 400601。
 - 抖音 40.8.0 / 400801，内部构建 40809900。
 - 抖音 41.0.0 / 410001，内部构建 41009900。
+- 抖音 41.3.0 / 410301，内部构建 41309900。功能覆盖以该版本的扫描诊断为准。
 
 ## 安装与使用
 
@@ -50,21 +51,15 @@ DouAi 是面向抖音的增强模块，作者 **yudigaga**。本仓库提供 LSP
 
 本地分析记录默认关闭；主动点击请求 AI 时才发送分析摘要。
 
-## 文档
+## 版本与帮助
 
-- [文档目录](https://github.com/yudigaga/DouAi/blob/main/docs/README.md)。
-- [完整帮助](https://github.com/yudigaga/DouAi/blob/main/docs/help.md)。
-- [0.2.93 发布记录](https://github.com/yudigaga/DouAi/blob/main/docs/release-0.2.93.md)。
-- [构建与发布状态](https://github.com/yudigaga/DouAi/blob/main/docs/releasing.md)。
-- [个人内容年志](https://github.com/yudigaga/DouAi/blob/main/docs/portrait-analysis.md)。
-
-历史安装包见 [本仓库 Releases](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases)，历史说明从主仓文档目录查阅。
+历史安装包和变更记录见 [Releases](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases)。使用说明可在模块设置的「关于 → 帮助」离线查看。
 
 ## 赞助
 
 如果你喜欢 DouAi，欢迎请我喝杯咖啡 ☕，感谢支持！
 
-<img src="docs/assets/sponsor-wechat.png" alt="微信赞赏码" width="360" />
+<img src="assets/sponsor-wechat.png" alt="微信赞赏码" width="360" />
 
 ## 免责协议
 
