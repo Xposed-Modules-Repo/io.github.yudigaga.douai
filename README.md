@@ -4,11 +4,11 @@
 
 DouAi 是面向抖音的增强模块，作者 **yudigaga**。本仓库提供 LSPosed 模块介绍及正式 APK。
 
-当前正式版：**0.3.25 / 227**。
+当前正式版：**0.3.29 / 231**。
 
-[下载 DouAi-0.3.25-release.apk](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases/download/227-0.3.25/DouAi-0.3.25-release.apk) · [源码仓库](https://github.com/yudigaga/DouAi)
+[下载 DouAi-0.3.29-release.apk](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.douai/releases/download/231-0.3.29/DouAi-0.3.29-release.apk) · [源码仓库](https://github.com/yudigaga/DouAi)
 
-本版适配抖音 41.3.0 的实况照片导出、关注／联系人列表「找用户」和普通单聊手动文字转语音，并改进设置页的播放衔接和本地画像。详见 [0.3.25 发布记录](https://github.com/yudigaga/DouAi/releases/tag/v0.3.25)。
+本版改进设置搜索与前置设置定位，减少播放、液态玻璃、评论区 AI 和自动回复的重复处理。详见 [0.3.29 发布记录](https://github.com/yudigaga/DouAi/releases/tag/v0.3.29)。
 
 ## 核心功能
 
